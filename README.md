@@ -4,6 +4,26 @@ An invoice approval app built on SAP Business Technology Platform (BTP) with the
 
 Approvers can approve or reject invoices. Viewers can only read them. The roles are enforced on the server, not just in the UI.
 
+## Screenshots
+
+### Invoice list after approvals and a rejection
+
+![Invoice list](images/invoice-list.png)
+
+INV-1001 and INV-1002 are APPROVED, INV-1003 is REJECTED, and INV-1004 is still OPEN.
+
+### Role rules and actions (`srv/service.cds`)
+
+![Service definition](images/service-cds.png)
+
+Viewers can read invoices. Only Approvers can run the approve and reject actions.
+
+### Data model (`db/schema.cds`)
+
+![Data model](images/schema-cds.png)
+
+The `Invoices` entity holds the invoice details, status, approver, approval time, and rejection reason.
+
 ## Features
 
 - Invoice data model defined in CDS (`db/schema.cds`)
